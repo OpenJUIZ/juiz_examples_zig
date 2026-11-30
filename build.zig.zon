@@ -9,8 +9,8 @@
         //   zig fetch --save=zigjuiz https://github.com/OpenJUIZ/juiz/releases/download/v<版>/zigjuiz-<版>.tar.gz
         // で書き換える (build.sh の JUIZ_GIT_REF と同じ版にする)
         .zigjuiz = .{
-            .url = "https://github.com/OpenJUIZ/juiz/releases/download/v0.6.0/zigjuiz-0.6.0.tar.gz",
-            .hash = "zigjuiz-0.6.0-SU50lM3SAgAvUBKSS4su_O3kz61ioiZtJ9hxOw79-1fz",
+            .url = "https://github.com/OpenJUIZ/juiz/releases/download/v0.7.0/zigjuiz-0.7.0.tar.gz",
+            .hash = "zigjuiz-0.7.0-SU50lJHcAgCUDI0StA7tpKS0yYEB1wH_cz6aWD5qxSLo",
         },
     },
     .paths = .{
