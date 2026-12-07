@@ -10,7 +10,7 @@
         // で書き換える (build.sh の JUIZ_GIT_REF と同じ版にする)
         .zigjuiz = .{
             .url = "https://github.com/OpenJUIZ/juiz/releases/download/v0.12.0/zigjuiz-0.12.0.tar.gz",
-            .hash = "zigjuiz-0.11.0-SU50lJLcAgAlqqvpP8u-DQuKParHMoE0DMqE0B3edMp5",
+            .hash = "zigjuiz-0.12.0-SU50lJLcAgDfySdvFO4sg5i0lxiNpPf4pmT0M06oOcr8",
         },
     },
     .paths = .{
