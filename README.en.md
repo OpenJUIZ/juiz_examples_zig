@@ -34,8 +34,8 @@ The plugins are installed with zigjuiz's `installBundle`, so their rpath is only
 ## 1. Install the juiz command
 
 ```sh
-cargo install juiz_app --version 0.10.1 --locked
-pip install pyjuiz==0.10.1
+cargo install juiz_app --version 0.11.0 --locked
+pip install pyjuiz==0.11.0
 ```
 
 ## 2. Build the examples
