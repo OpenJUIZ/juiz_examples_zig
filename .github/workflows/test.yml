@@ -54,9 +54,13 @@ jobs:
         if: runner.os != 'Linux'
         run: echo "PYTHON=python" >> "$GITHUB_ENV"
       - uses: dtolnay/rust-toolchain@stable
+      # Zig のグローバルキャッシュ (~/.cache/zig) は保存・復元しない (#18)。
+      # 復元すると取得済みの zigjuiz が .hash の値で見つかり、build.zig.zon の .url を見ないので、
+      # .hash の書き換え漏れ (利用者の手元では不一致で失敗する) を CI が見逃す。毎回取得し直す (アーカイブは 50 KB ほど)
       - uses: mlugg/setup-zig@v2
         with:
           version: ${{ env.ZIG_VERSION }}
+          use-cache: false
       - name: juiz コマンドのキャッシュ
         id: juiz-cache
         uses: actions/cache@v4
